@@ -1,11 +1,5 @@
-# EisenRook Game Studio: legal pages
+# EisenRook Game Studio: legal pages (moved)
 
-The privacy policies and data deletion pages of EisenRook Game Studio's games, served by GitHub Pages at
-https://mybestgames.github.io/eisenrook-legal/.
-
-| Game | Privacy policy | Data deletion |
-|---|---|---|
-| SPEEDXFLY | [speedxfly/privacy/](speedxfly/privacy/index.html) | [speedxfly/delete/](speedxfly/delete/index.html) |
-
-Plain HTML and one stylesheet, no build step. This repository holds only these pages; each page's history is its
-public record of changes. Contact: info@eisenrook.com.
+The privacy policies and data deletion pages now live on the studio's website, https://eisenrook.com
+(repository `mybestgames/eisenrook`): SPEEDXFLY's at https://eisenrook.com/speedxfly/privacy/ and
+https://eisenrook.com/speedxfly/delete/. These pages only forward there. Archived.
